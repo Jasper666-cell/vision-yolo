@@ -1,0 +1,35 @@
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# IDE 与编辑器
+.vscode/
+.idea/
+*.swp
+
+# 系统临时文件
+.DS_Store
+Thumbs.db
+
+# 密钥与环境变量
+.env
+.env.*
+*.key
+*.pem
+*secret*
+
+# YOLO 临时缓存与下载的大体积官方权重
+dataset/labels/*.cache
+*.cache
+yolo*.pt
+!runs/**/best.pt
+
+# 原始大视频（若体积过大建议不提交，或在 README 中放网盘链接）
+raw_videos/
+extracted_frames/
+extracted_labels/
