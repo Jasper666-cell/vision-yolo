@@ -1,0 +1,17 @@
+{
+  "source_video": "video04.MOV",
+  "output_video": "runs/detect/predict/video04_pred.mp4",
+  "resolution": "1280x720",
+  "fps": 29.99,
+  "processed_frames": 455,
+  "detected_frames": 455,
+  "detection_frame_ratio": 1.0,
+  "total_boxes": 1669,
+  "per_class_boxes": {
+    "correction_tape": 978,
+    "mouse": 427,
+    "earbuds": 264
+  },
+  "avg_confidence": 0.5524,
+  "conf_threshold": 0.25
+}
