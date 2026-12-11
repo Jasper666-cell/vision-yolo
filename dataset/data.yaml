@@ -1,0 +1,9 @@
+# YOLO 数据集配置文件（如提示找不到路径，可将 path 改为 dataset 的绝对路径）
+path: dataset
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: mouse
+  1: correction_tape
+  2: earbuds
